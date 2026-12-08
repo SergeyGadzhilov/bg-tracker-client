@@ -1,5 +1,27 @@
-header {
+@import "../logo/logo.css";
+
+.header {
   height: 82px;
+  display: flex;
+  align-items: center;
+  padding: 0 max(32px, calc((100vw - 1300px) / 2));
   border-bottom: 1px solid rgb(23 42 35 / 7%);
-  background-color: rgb(246 247 242 / 94%);
+  background-color: var(--color-background);
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 680px) {
+  .header {
+    height: 68px;
+    padding: 0 20px;
+  }
+
+  .header__logo {
+    transform: scale(0.9);
+    transform-origin: left center;
+  }
 }

@@ -1,0 +1,44 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #172a23;
+  text-decoration: none;
+}
+
+.logo__mark {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  place-items: center;
+  border-radius: 12px;
+  background-color: #176443;
+}
+
+.logo__mark svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: #e4efcf;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.logo__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.logo__subtitle {
+  display: block;
+  margin-top: 3px;
+  color: #829087;
+  font-family: var(--font-sans);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
