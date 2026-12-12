@@ -1,0 +1,50 @@
+<section class="movement layout-container" id="movement">
+  <div class="movement__heading">
+    <div>
+      <div class="movement__eyebrow">
+        <span>COMMUNITY SIGNALS</span>
+        <span class="movement__eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h2>Latest changes</h2>
+      <p>Anonymized events shared by participants.</p>
+    </div>
+    <div class="movement__tools">
+      <span>0 records</span>
+      <button type="button" title="Refresh" aria-label="Refresh data">↻</button>
+    </div>
+  </div>
+
+  <div class="movement__events" aria-live="polite"></div>
+
+  <div class="movement__empty-state">
+    <span class="movement__empty-illustration">
+      <svg viewBox="0 0 72 72" aria-hidden="true">
+        <path d="M13 51h46M18 45l13-14 9 8 17-21" />
+        <circle cx="18" cy="45" r="3" />
+        <circle cx="31" cy="31" r="3" />
+        <circle cx="40" cy="39" r="3" />
+        <circle cx="57" cy="18" r="3" />
+      </svg>
+    </span>
+    <h3>The first updates will appear here</h3>
+    <p>There are no published events yet. We’ll show them when there are updates that can be shared safely.</p>
+    <a class="movement__button" href="#share">
+      <span>Share the first update</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <p class="movement__disclaimer">
+    <span aria-hidden="true">ⓘ</span>
+    <span>Community data is not official statistics and may not reflect all applications.</span>
+  </p>
+
+  <template class="movement__event-template">
+    <article class="movement__event-row">
+      <time class="movement__event-date"></time>
+      <div class="movement__event-main"><span class="movement__event-avatar">◎</span><div><strong></strong><small></small></div></div>
+      <div class="movement__event-status"><b></b><span></span></div>
+      <span class="movement__event-badge"></span>
+    </article>
+  </template>
+</section>

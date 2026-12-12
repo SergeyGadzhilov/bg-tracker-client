@@ -11,10 +11,16 @@
   </head>
   <body>
     <%- include("src/components/header/header.ejs") %>
-    <main>
+    <main id="top">
       <%- include("src/components/banner/banner.ejs") %>
+      <%- include("src/components/metrics/metrics.ejs") %>
+      <%- include("src/components/movement/movement.ejs") %>
+      <%- include("src/components/share/share.ejs") %>
+      <%- include("src/components/about/about.ejs") %>
+      <%- include("src/components/method/method.ejs") %>
+      <%- include("src/components/privacy/privacy.ejs") %>
     </main>
-    <div id="app"></div>
+    <%- include("src/components/footer/footer.ejs") %>
     <script type="module" src="/src/index.ts"></script>
   </body>
 </html>

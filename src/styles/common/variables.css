@@ -1,5 +1,12 @@
 :root {
   --color-background: #f6f7f2;
+  --color-ink: #172a23;
+  --color-ink-soft: #40534a;
+  --color-muted: #758078;
+  --color-line: #e4e9e1;
+  --color-green: #176443;
+  --color-green-light: #d8e9c5;
+  --color-orange: #e8985b;
   --font-sans: "DM Sans", Arial, sans-serif;
   --font-display: "Manrope", "DM Sans", Arial, sans-serif;
 }

@@ -3,3 +3,10 @@
 @import "./common/base.css";
 @import "../components/header/header.css";
 @import "../components/banner/banner.css";
+@import "../components/metrics/metrics.css";
+@import "../components/movement/movement.css";
+@import "../components/share/share.css";
+@import "../components/about/about.css";
+@import "../components/method/method.css";
+@import "../components/privacy/privacy.css";
+@import "../components/footer/footer.css";
